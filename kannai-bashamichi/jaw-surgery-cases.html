@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.className+=" js";</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaw surgery — before &amp; after case examples — Kannai Bashamichi, Yokohama</title>
+<meta name="description" content="Real before-and-after case examples of corrective jaw surgery (orthognathic surgery) at Kannai Bashamichi, Yokohama — drag the slider to compare facial balance before and after treatment.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+/* ---------- before / after cases (page-scoped) ---------- */
+.cases{display:grid;gap:clamp(56px,8vw,104px)}
+.case-head{max-width:60ch}
+.case-head .role{color:var(--plum);font-weight:700;font-family:var(--body);font-size:.92rem;margin-bottom:.7rem}
+.case-head h2{font-size:clamp(1.9rem,3.4vw,2.8rem)}
+.case-head p{color:var(--ink-2);margin-top:1rem;max-width:60ch}
+.ba-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2.4vw,30px);margin-top:2rem}
+.ba-grid.ct{grid-template-columns:1fr;max-width:560px}
+.ba-item .vlabel{font-family:var(--body);font-size:.74rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin:0 0 .7rem}
+
+/* comparison slider */
+.ba{position:relative;border-radius:18px;overflow:hidden;background:var(--bg-tint);
+  box-shadow:0 34px 70px -40px rgba(40,25,60,.5);touch-action:none;cursor:ew-resize;user-select:none;
+  --pos:50%}
+.ba img{display:block;width:100%;height:auto;pointer-events:none;-webkit-user-drag:none}
+.ba .ba-after{position:relative;z-index:1}
+.ba .ba-before{position:absolute;inset:0;z-index:2;clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba .ba-before img{width:100%;height:100%;object-fit:cover}
+.ba .ba-tag{position:absolute;top:.85rem;z-index:4;font-family:var(--body);font-weight:700;font-size:.66rem;
+  letter-spacing:.12em;text-transform:uppercase;padding:.38em .8em;border-radius:999px;color:#fff;
+  background:rgba(36,27,43,.66);backdrop-filter:blur(4px)}
+.ba .ba-tag.b{left:.85rem}
+.ba .ba-tag.a{right:.85rem;background:rgba(90,58,120,.82)}
+.ba .ba-divider{position:absolute;top:0;bottom:0;left:var(--pos);z-index:5;width:2px;
+  background:rgba(255,255,255,.92);transform:translateX(-1px);box-shadow:0 0 0 1px rgba(36,27,43,.18)}
+.ba .ba-handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;
+  border-radius:50%;background:#fff;box-shadow:0 6px 18px -4px rgba(36,27,43,.6);display:grid;place-items:center;
+  color:var(--plum)}
+.ba .ba-handle svg{width:20px;height:20px}
+.ba:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.ba-hint{display:flex;align-items:center;gap:.5rem;margin-top:.8rem;color:var(--ink-3);
+  font-family:var(--body);font-size:.82rem}
+.ba-hint svg{width:1.05em;height:1.05em}
+.ba-disclaimer{margin-top:1.4rem;color:var(--ink-3);font-family:var(--body);font-size:.82rem;line-height:1.6;max-width:64ch}
+@media(max-width:720px){.ba-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="preloader" id="preloader"><div class="pl-mark">関</div><div class="pl-num">0</div><div class="pl-bar"><i></i></div><div class="pl-cap">Kannai Bashamichi — Yokohama</div></div>
+<header class="head" id="head"><div class="wrap"><nav class="nav">
+  <a class="brand" href="index.html" aria-label="Kannai Bashamichi Dental Office — home">
+    <img class="logo logo-white" src="images/logo-kb-white.svg" alt="K.B. Dental — Kannai Bashamichi Dental Office">
+    <img class="logo logo-color" src="images/logo-kb.png" alt="K.B. Dental — Kannai Bashamichi Dental Office">
+  </a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <div class="has-drop"><button type="button">The Clinic <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="drop"><span class="dh">About</span>
+        <a href="clinic.html">The clinic &amp; facilities</a><a href="doctor.html">Dr. Takeshi Kawai</a><a href="access.html">Access &amp; visiting</a><a href="first-visit.html">Your first visit</a></div></div>
+    <div class="has-drop"><button type="button">Treatments <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="drop"><span class="dh">Treatments</span>
+        <a href="treatments.html">All treatments</a><a href="fear-free.html">Fear-free dentistry</a><a href="general.html">General &amp; preventive</a><a href="orthodontics.html">Orthodontics</a><a href="jaw-surgery.html">Jaw surgery (orthognathic)</a><a href="implants.html">Implants</a><a href="dentures.html">Dentures</a><a href="gum-care.html">Gum &amp; bad-breath care</a><a href="oral-surgery.html">Wisdom teeth &amp; oral surgery</a><a href="cosmetic.html">Cosmetic dentistry</a><a href="sleep-apnea.html">Sleep apnea &amp; snoring</a><a href="metal-allergy.html">Metal allergy</a></div></div>
+    <a href="fees.html">Fees</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-cta">
+    <button class="btn btn-primary" data-book>Book online</button>
+    <button class="burger" aria-label="Open menu">☰</button>
+  </div>
+</nav></div></header>
+
+<section class="subhero">
+  <div class="hero-bg"><div class="hero-fallback"></div><img class="sub-bg" src="images/c_ope.jpg" alt=""></div>
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> &nbsp;/&nbsp; <a href="treatments.html">Treatments</a> &nbsp;/&nbsp; <a href="jaw-surgery.html">Jaw surgery</a> &nbsp;/&nbsp; <b>Case examples</b></div>
+    <h1 class="lines"><span class="line">Before &amp; after: real jaw-surgery cases.</span></h1>
+    <p class="lead">Drag the slider on each image to see how orthognathic surgery changed facial balance and jaw position. Both cases were planned with in-house CT and treated in coordination with our partner surgical team.</p>
+  </div>
+</section>
+
+<section class="section"><div class="wrap">
+  <p class="lede-q reveal">The change is in the bone — so it shows in the whole face, not just the smile.</p>
+  <p class="standfirst reveal" style="margin-top:1.6rem">These are two patients treated for jaw-position and facial-balance concerns. Move the divider left and right to compare the same view before treatment and after. Front and three-quarter angles are shown for each case; one case also includes the before-and-after 3-D CT of the jaw.</p>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap">
+  <div class="cases">
+
+    <!-- CASE 1 -->
+    <article class="case">
+      <div class="case-head reveal">
+        <div class="role">Case 1 · Orthognathic surgery</div>
+        <h2>A more balanced lower face and jawline</h2>
+        <p>Correction of jaw position combined with orthodontic treatment before and after surgery. Compare the front and three-quarter views below.</p>
+      </div>
+      <div class="ba-grid">
+        <div class="ba-item">
+          <p class="vlabel">Front view</p>
+          <figure class="ba" data-ba tabindex="0" role="slider" aria-label="Case 1 front view — before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <img class="ba-after" src="images/cases/case1_front_after.jpg" alt="Case 1, front view, after jaw surgery">
+            <div class="ba-before"><img src="images/cases/case1_front_before.jpg" alt="Case 1, front view, before jaw surgery"></div>
+            <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+            <div class="ba-divider"><span class="ba-handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 6 15 12 9 18"/></svg></span></div>
+          </figure>
+        </div>
+        <div class="ba-item">
+          <p class="vlabel">Three-quarter view</p>
+          <figure class="ba" data-ba tabindex="0" role="slider" aria-label="Case 1 three-quarter view — before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <img class="ba-after" src="images/cases/case1_obliqueL_after.jpg" alt="Case 1, three-quarter view, after jaw surgery">
+            <div class="ba-before"><img src="images/cases/case1_obliqueL_before.jpg" alt="Case 1, three-quarter view, before jaw surgery"></div>
+            <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+            <div class="ba-divider"><span class="ba-handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 6 15 12 9 18"/></svg></span></div>
+          </figure>
+        </div>
+        <div class="ba-item">
+          <p class="vlabel">Profile / three-quarter (opposite side)</p>
+          <figure class="ba" data-ba tabindex="0" role="slider" aria-label="Case 1 opposite three-quarter view — before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <img class="ba-after" src="images/cases/case1_obliqueR_after.jpg" alt="Case 1, opposite three-quarter view, after jaw surgery">
+            <div class="ba-before"><img src="images/cases/case1_obliqueR_before.jpg" alt="Case 1, opposite three-quarter view, before jaw surgery"></div>
+            <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+            <div class="ba-divider"><span class="ba-handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 6 15 12 9 18"/></svg></span></div>
+          </figure>
+        </div>
+      </div>
+      <p class="ba-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 3 12 9 6"/><polyline points="15 6 21 12 15 18"/></svg> Drag the divider, or tap either side, to compare before and after.</p>
+    </article>
+
+    <!-- CASE 2 -->
+    <article class="case">
+      <div class="case-head reveal">
+        <div class="role">Case 2 · Orthognathic surgery</div>
+        <h2>Repositioning the jaw for bite and profile</h2>
+        <p>Surgical correction of the jaw bone, planned from the in-house CT. Below: front and three-quarter photographs, plus the before-and-after 3-D CT reconstruction of the jaw itself.</p>
+      </div>
+      <div class="ba-grid">
+        <div class="ba-item">
+          <p class="vlabel">Front view</p>
+          <figure class="ba" data-ba tabindex="0" role="slider" aria-label="Case 2 front view — before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <img class="ba-after" src="images/cases/case2_front_after.jpg" alt="Case 2, front view, after jaw surgery">
+            <div class="ba-before"><img src="images/cases/case2_front_before.jpg" alt="Case 2, front view, before jaw surgery"></div>
+            <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+            <div class="ba-divider"><span class="ba-handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 6 15 12 9 18"/></svg></span></div>
+          </figure>
+        </div>
+        <div class="ba-item">
+          <p class="vlabel">Three-quarter view</p>
+          <figure class="ba" data-ba tabindex="0" role="slider" aria-label="Case 2 three-quarter view — before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <img class="ba-after" src="images/cases/case2_obliqueL_after.jpg" alt="Case 2, three-quarter view, after jaw surgery">
+            <div class="ba-before"><img src="images/cases/case2_obliqueL_before.jpg" alt="Case 2, three-quarter view, before jaw surgery"></div>
+            <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+            <div class="ba-divider"><span class="ba-handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 6 15 12 9 18"/></svg></span></div>
+          </figure>
+        </div>
+        <div class="ba-item">
+          <p class="vlabel">Profile / three-quarter (opposite side)</p>
+          <figure class="ba" data-ba tabindex="0" role="slider" aria-label="Case 2 opposite three-quarter view — before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <img class="ba-after" src="images/cases/case2_obliqueR_after.jpg" alt="Case 2, opposite three-quarter view, after jaw surgery">
+            <div class="ba-before"><img src="images/cases/case2_obliqueR_before.jpg" alt="Case 2, opposite three-quarter view, before jaw surgery"></div>
+            <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+            <div class="ba-divider"><span class="ba-handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 6 15 12 9 18"/></svg></span></div>
+          </figure>
+        </div>
+      </div>
+      <div class="ba-grid ct">
+        <div class="ba-item">
+          <p class="vlabel">3-D CT — jaw structure</p>
+          <figure class="ba" data-ba tabindex="0" role="slider" aria-label="Case 2 3-D CT — before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+            <img class="ba-after" src="images/cases/case2_ct_after.jpg" alt="Case 2, 3-D CT of the jaw, after surgery">
+            <div class="ba-before"><img src="images/cases/case2_ct_before.jpg" alt="Case 2, 3-D CT of the jaw, before surgery"></div>
+            <span class="ba-tag b">Before</span><span class="ba-tag a">After</span>
+            <div class="ba-divider"><span class="ba-handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/><polyline points="9 6 15 12 9 18"/></svg></span></div>
+          </figure>
+        </div>
+      </div>
+      <p class="ba-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 3 12 9 6"/><polyline points="15 6 21 12 15 18"/></svg> Drag the divider, or tap either side, to compare before and after.</p>
+    </article>
+
+  </div>
+
+  <p class="ba-disclaimer">Clinical photographs and CT images from patients treated at Kannai Bashamichi. Identifying features are masked to protect privacy. Results shown are individual outcomes and are not a guarantee of any particular result; every case is assessed and planned individually.</p>
+</div></section>
+
+<section class="section step"><div class="wrap"><div class="final">
+  <h2 class="statement reveal">Considering jaw surgery?</h2>
+  <p class="standfirst reveal" style="margin-inline:auto">Start with a consultation and CT assessment. Book online in under a minute, or message us on LINE — in English.</p>
+  <div class="row">
+    <button class="btn btn-primary mag" data-mag=".3" data-book>Book online</button>
+    <a class="btn btn-line" href="https://line.me/R/ti/p/@kabashika" target="_blank" rel="noopener">Message on LINE</a>
+    <a class="btn btn-ghost" href="jaw-surgery.html">Back to jaw surgery</a>
+  </div>
+</div></div></section>
+
+<footer class="foot"><div class="wrap">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <img class="logo" src="images/logo-kb-white.svg" alt="K.B. Dental — Kannai Bashamichi Dental Office">
+      <p>Bashamichi RA Building 2F,<br>5-68 Onoe-cho, Naka-ku,<br>Yokohama, Kanagawa 231-0015</p>
+      <span class="fpill">English-speaking patients welcome</span>
+    </div>
+    <div><h4>Visit</h4>
+      <p>Mon · Tue · Thu · Fri<br>10:00–14:00 / 16:00–20:00</p>
+      <p>Saturday<br>11:00–14:00 / 16:00–19:00</p>
+      <p>Closed Wed, Sun &amp; holidays</p>
+      <a href="access.html">Map &amp; access →</a></div>
+    <div><h4>Treatments</h4>
+      <a href="fear-free.html">Fear-free dentistry</a><a href="jaw-surgery.html">Jaw surgery (orthognathic)</a><a href="implants.html">Implants</a><a href="orthodontics.html">Orthodontics</a><a href="treatments.html">All treatments</a></div>
+    <div><h4>Contact</h4>
+      <a href="tel:+81452990488">045-299-0488</a><a href="https://line.me/R/ti/p/@kabashika" target="_blank" rel="noopener">LINE · @kabashika</a><a href="https://www.instagram.com/kabashika/" target="_blank" rel="noopener">Instagram</a><a href="contact.html">Book / enquire →</a></div>
+  </div>
+  <div class="foot-bottom">
+    <span><span class="star">★</span> 4.1 · 234 Google reviews · © Kannai Bashamichi Dental Office</span>
+    <span>Website by <a href="https://stellarhausmedia.com" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Stellar Haus Media</a></span>
+  </div>
+</div></footer>
+<div class="fab" id="fab"><button class="btn btn-primary" data-book>Book online</button></div>
+
+<script>
+/* before/after comparison sliders — self-contained, no dependencies */
+(function(){
+  function clamp(v,a,b){return v<a?a:v>b?b:v;}
+  function setPos(el,pct){
+    pct=clamp(pct,0,100);
+    el.style.setProperty('--pos',pct+'%');
+    el.setAttribute('aria-valuenow',Math.round(pct));
+  }
+  document.querySelectorAll('[data-ba]').forEach(function(el){
+    var dragging=false;
+    function pctFromEvent(e){
+      var r=el.getBoundingClientRect();
+      var x=(e.touches?e.touches[0].clientX:e.clientX)-r.left;
+      return (x/r.width)*100;
+    }
+    function start(e){dragging=true;setPos(el,pctFromEvent(e));}
+    function move(e){if(dragging){setPos(el,pctFromEvent(e));e.preventDefault();}}
+    function end(){dragging=false;}
+    el.addEventListener('pointerdown',function(e){el.setPointerCapture&&el.setPointerCapture(e.pointerId);start(e);});
+    el.addEventListener('pointermove',move);
+    el.addEventListener('pointerup',end);
+    el.addEventListener('pointercancel',end);
+    /* keyboard */
+    el.addEventListener('keydown',function(e){
+      var cur=parseFloat(el.style.getPropertyValue('--pos'))||50;
+      if(e.key==='ArrowLeft'){setPos(el,cur-4);e.preventDefault();}
+      else if(e.key==='ArrowRight'){setPos(el,cur+4);e.preventDefault();}
+      else if(e.key==='Home'){setPos(el,0);e.preventDefault();}
+      else if(e.key==='End'){setPos(el,100);e.preventDefault();}
+    });
+    setPos(el,50);
+  });
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
